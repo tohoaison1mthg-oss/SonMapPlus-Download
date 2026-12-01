@@ -26,13 +26,28 @@ Cài bản mới đè lên bản cũ được; DGN, MDB và cài đặt của b�
 
 ## Tài khoản
 
-Lần đầu mở SonMap+, bạn có hai lựa chọn:
+### Dùng thử (từ V10.40: đầy đủ chức năng, không cần chờ duyệt)
 
-- **Đăng ký** bằng email và mật khẩu, xác nhận email, rồi chờ quản trị duyệt. Sau khi được duyệt, đăng nhập để dùng
-  bản đầy đủ. Chọn "Ghi nhớ đăng nhập" để không phải đăng nhập lại; SonMap+ tự gia hạn khi có mạng.
-- **Dùng thử** 14 ngày, không cần tài khoản. Bản dùng thử chỉ để xem: hợp thửa, lưu thay đổi vào MDB và xuất hồ sơ bị khóa.
+1. Mở SonMap+, nhập email và mật khẩu (ít nhất 6 ký tự), bấm **Đăng ký**.
+2. Mở hộp thư, bấm đường link xác nhận (không thấy thư thì xem mục Spam/Thư rác).
+3. Quay lại SonMap+, nhập email và mật khẩu vừa đăng ký, bấm **Dùng thử**.
+
+Bản dùng thử:
+
+- Dùng đủ mọi chức năng (xuất hồ sơ, lưu MDB, hợp thửa…) trong **7 ngày**, xuất tối đa **30 thửa**.
+- Hồ sơ xuất có chữ **"BẢN DÙNG THỬ"** in chéo trên bản vẽ.
+- Mỗi lần mở SonMap+ cần có Internet.
+- Mỗi máy và mỗi email chỉ được dùng thử một lần.
+- Số ngày và số thửa còn lại: **Công cụ → Tài khoản**.
+
+### Dùng chính thức
+
+Liên hệ quản trị, gửi kèm **email đã đăng ký** trong SonMap+. Khi tài khoản được kích hoạt, nhập email và mật khẩu
+rồi bấm **Đăng nhập** (không bấm Dùng thử). Bản chính thức không giới hạn số thửa và hồ sơ không có chữ "BẢN DÙNG THỬ".
+Chọn "Ghi nhớ đăng nhập" để không phải đăng nhập lại; SonMap+ tự gia hạn khi có mạng.
 
 Mỗi tài khoản dùng được trên một số máy nhất định. Đổi máy thì liên hệ quản trị.
+Bản V10.39 trở về trước không còn dùng thử được; hãy tải bản mới nhất.
 
 ## Gặp lỗi
 
