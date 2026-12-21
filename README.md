@@ -53,6 +53,10 @@ Bản V10.39 trở về trước không còn dùng thử được; hãy tải b�
 
 - Lỗi "unable to get IDE - 0x8004055b" trong MicroStation: máy thiếu VBA 6.5, chạy lại bước 3.
 - Cài không xong: trình cài hiện đường dẫn nhật ký; gửi tệp đó cho quản trị.
+- **V10.45 không mở, báo "SonMap+ khong khoi dong duoc"** (nhật ký có `bad screen distance "1.6111…"`): tải
+  [SuaLoi_KhoiDong_V10_45.cmd](https://github.com/tohoaison1mthg-oss/SonMapPlus-Download/raw/main/sua-loi/SuaLoi_KhoiDong_V10_45.cmd),
+  bấm đúp để chạy (Windows hỏi thì chọn **More info → Run anyway**), thấy "DA SUA XONG" thì mở lại SonMap+.
+  Không đụng tới DGN, MDB, cài đặt hay tài khoản.
 - SonMap+ không mở: gửi tệp `%LOCALAPPDATA%\SonMapPlus\App\data\startup-error.log` (nếu có).
 
 Kho này chỉ chứa bộ cài, không chứa mã nguồn.
