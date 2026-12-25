@@ -23,6 +23,7 @@ Vào mục **[Releases](../../releases/latest)**, tải tệp `SonMapPlus_V…_F
 5. Mở lối tắt **SonMap+** trên Desktop.
 
 Cài bản mới đè lên bản cũ được; DGN, MDB và cài đặt của bạn được giữ nguyên.
+Đã có V10.46 trở lên thì cập nhật ngay trong SonMap+: **Công cụ → Kiểm tra cập nhật… → Tải và cài đặt**.
 
 ## Tài khoản
 
@@ -53,7 +54,11 @@ Bản V10.39 trở về trước không còn dùng thử được; hãy tải b�
 
 - Lỗi "unable to get IDE - 0x8004055b" trong MicroStation: máy thiếu VBA 6.5, chạy lại bước 3.
 - Cài không xong: trình cài hiện đường dẫn nhật ký; gửi tệp đó cho quản trị.
-- **V10.45 không mở, báo "SonMap+ khong khoi dong duoc"** (nhật ký có `bad screen distance "1.6111…"`): tải
+- **SonMap+ tự tắt ngay khi mở, hoặc Tạo topology báo `FormatException`** (máy Windows dùng dấu phẩy thập phân):
+  đã sửa ở V10.48. Tải bản mới nhất ở mục Releases và cài đè lên bản cũ.
+- Báo không nạp được phần kết nối MicroStation: V10.48 đã thử với V8i 08.11.09.578. Máy dùng bản V8i khác thì gửi
+  nội dung thông báo cho quản trị.
+- **V10.45 không mở, báo "SonMap+ khong khoi dong duoc"** (nhật ký có `bad screen distance "1.6111…"`): cách nhanh nhất là cài V10.48. Nếu chưa tải được bản mới thì tải
   [SuaLoi_KhoiDong_V10_45.cmd](https://github.com/tohoaison1mthg-oss/SonMapPlus-Download/raw/main/sua-loi/SuaLoi_KhoiDong_V10_45.cmd),
   bấm đúp để chạy (Windows hỏi thì chọn **More info → Run anyway**), thấy "DA SUA XONG" thì mở lại SonMap+.
   Không đụng tới DGN, MDB, cài đặt hay tài khoản.
